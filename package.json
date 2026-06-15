@@ -6,5 +6,11 @@
   "author": "Lars de Ridder <lars@xithing.io>",
   "license": "MIT",
   "files": ["scss"],
-  "style": "scss/index.scss"
+  "style": "scss/index.scss",
+  "scripts": {
+    "test": "sass --no-source-map scss/index.scss /tmp/scss-utils.css"
+  },
+  "devDependencies": {
+    "sass": "^1.89.2"
+  }
 }

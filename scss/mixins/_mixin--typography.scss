@@ -1,3 +1,5 @@
+@use "mixin--breakpoints" as *;
+
 @mixin font-size($fs-map, $fs-breakpoints: $breakpoints) {
   @each $scale, $size in $fs-map {
     @if $scale == null {
